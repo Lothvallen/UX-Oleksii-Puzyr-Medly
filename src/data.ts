@@ -368,5 +368,11 @@ export const scheduleByDay = [
 ];
 
 export const initialStatuses: Record<number, DoseStatus[]> = {
-  // Сюда перенеси существующий initialStatuses без изменений.
+  0: ["done", "optional"],
+  1: ["required", "done"],
+  2: ["required", "optional"],
+  3: ["required", "optional", "optional"],
+  4: ["done", "done", "required", "optional"],
+  5: ["done", "required"],
+  6: ["optional", "optional"],
 };
