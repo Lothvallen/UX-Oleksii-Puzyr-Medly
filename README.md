@@ -58,7 +58,7 @@ src/
 │   ├── Icon.tsx
 │   ├── MedicineCard.tsx
 │   ├── MedicineTypeIcon.tsx
-│   └── MedicineCard.tsx
+│   └── WeekStrip.tsx
 ├── pages/
 │   ├── AddMedicine.tsx
 │   ├── DetailScreen.tsx
