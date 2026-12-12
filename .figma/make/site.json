@@ -1,0 +1,10 @@
+{
+  "description": "Helps people find trusted guidance for missed or uncertain medication doses, track medicine use, and know when to contact a healthcare professional.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
