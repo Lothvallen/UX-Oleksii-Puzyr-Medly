@@ -211,7 +211,9 @@ export const ui = {
 } as const;
 
 export const weekDays: Record<Language, string[]> = {
-  // Сюда перенеси существующий объект weekDays без изменений.
+  SK: ["Po", "Ut", "St.", "Št", "Pi", "So", "Ne"],
+  EN: ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+  RU: ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
 };
 
 export const medicines: Medicine[] = [
