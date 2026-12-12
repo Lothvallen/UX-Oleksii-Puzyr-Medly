@@ -358,7 +358,13 @@ export const medicines: Medicine[] = [
 ];
 
 export const scheduleByDay = [
-  // Сюда перенеси существующий scheduleByDay без изменений.
+  ["levothyroxine", "paracetamol"],
+  ["metformin", "atorvastatin"],
+  ["ibuprofen", "metformin"],
+  ["amoxicillin", "paracetamol", "metformin"],
+  ["amoxicillin", "ibuprofen", "metformin", "atorvastatin"],
+  ["levothyroxine", "metformin"],
+  ["paracetamol", "atorvastatin"],
 ];
 
 export const initialStatuses: Record<number, DoseStatus[]> = {
