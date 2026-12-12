@@ -217,7 +217,144 @@ export const weekDays: Record<Language, string[]> = {
 };
 
 export const medicines: Medicine[] = [
-  // Сюда перенеси весь существующий массив medicines без изменений.
+ {
+    id: "paracetamol",
+    kind: "tablet",
+    name: { SK: "Paracetamol 500 mg", EN: "Paracetamol 500 mg", RU: "Парацетамол 500 мг" },
+    description: { SK: "Liek proti bolesti a horúčke", EN: "Pain and fever medicine", RU: "Средство от боли и жара" },
+    use: {
+      SK: "Paracetamol sa používa na krátkodobú liečbu miernej až strednej bolesti a horúčky.",
+      EN: "Paracetamol is used for short-term relief of mild to moderate pain and fever.",
+      RU: "Парацетамол применяют для кратковременного облегчения лёгкой и умеренной боли и снижения температуры.",
+    },
+    missed: {
+      SK: "Vynechanú dávku užite, keď si spomeniete, ak sa už neblíži čas ďalšej dávky. Neužívajte dvojnásobnú dávku a dodržte odstup uvedený v príbalovom letáku.",
+      EN: "Take the missed dose when you remember unless it is nearly time for the next dose. Do not take a double dose and keep the interval stated in the leaflet.",
+      RU: "Примите пропущенную дозу, когда вспомните, если уже не приближается время следующей. Не принимайте двойную дозу и соблюдайте интервал из инструкции.",
+    },
+    caution: {
+      SK: "Neprekračujte dávku na obale. Súbežné užívanie viacerých prípravkov s paracetamolom môže poškodiť pečeň.",
+      EN: "Do not exceed the dose on the package. Taking several paracetamol-containing products can damage the liver.",
+      RU: "Не превышайте дозу на упаковке. Одновременный приём нескольких средств с парацетамолом может повредить печень.",
+    },
+    source: "https://www.nhs.uk/medicines/paracetamol-for-adults/how-and-when-to-take-paracetamol-for-adults/",
+    sourceLabel: "NHS — Paracetamol for adults",
+  },
+  {
+    id: "ibuprofen",
+    kind: "capsule",
+    name: { SK: "Ibuprofén 400 mg", EN: "Ibuprofen 400 mg", RU: "Ибупрофен 400 мг" },
+    description: { SK: "Protizápalový liek proti bolesti", EN: "Anti-inflammatory painkiller", RU: "Противовоспалительное обезболивающее" },
+    use: {
+      SK: "Ibuprofen je nesteroidový protizápalový liek na bolesť, zápal a horúčku.",
+      EN: "Ibuprofen is a non-steroidal anti-inflammatory medicine for pain, inflammation, and fever.",
+      RU: "Ибупрофен — нестероидное противовоспалительное средство от боли, воспаления и жара.",
+    },
+    missed: {
+      SK: "Ak ho užívate pravidelne, užite dávku po spomenutí, pokiaľ sa neblíži ďalšia. Neužívajte dve dávky naraz.",
+      EN: "If taking it regularly, take the dose when remembered unless the next one is due soon. Do not take two doses together.",
+      RU: "При регулярном приёме примите дозу, когда вспомните, если следующая не должна быть скоро. Не принимайте две дозы вместе.",
+    },
+    caution: {
+      SK: "Nie je vhodný pre každého, najmä pri žalúdočnom vrede, niektorých ochoreniach srdca a v neskorom tehotenstve. Overte si vhodnosť u lekárnika.",
+      EN: "It is not suitable for everyone, especially with stomach ulcers, some heart conditions, or late pregnancy. Check with a pharmacist.",
+      RU: "Подходит не всем, особенно при язве желудка, некоторых болезнях сердца и на поздних сроках беременности. Уточните у фармацевта.",
+    },
+    source: "https://www.nhs.uk/medicines/ibuprofen-for-adults/",
+    sourceLabel: "NHS — Ibuprofen for adults",
+  },
+  {
+    id: "amoxicillin",
+    kind: "capsule",
+    name: { SK: "Amoxicilín 500 mg", EN: "Amoxicillin 500 mg", RU: "Амоксициллин 500 мг" },
+    description: { SK: "Penicilínové antibiotikum", EN: "Penicillin antibiotic", RU: "Антибиотик пенициллинового ряда" },
+    use: {
+      SK: "Amoxicilín je antibiotikum na liečbu vybraných bakteriálnych infekcií. Užívajte ho presne podľa predpisu.",
+      EN: "Amoxicillin is an antibiotic for selected bacterial infections. Take it exactly as prescribed.",
+      RU: "Амоксициллин — антибиотик для лечения определённых бактериальных инфекций. Принимайте строго по назначению.",
+    },
+    missed: {
+      SK: "Užite vynechanú dávku hneď, ako si spomeniete, potom pred ďalšou dávkou počkajte približne 4 hodiny. Neužívajte dvojnásobnú dávku.",
+      EN: "Take the missed dose as soon as you remember, then wait about 4 hours before the next dose. Do not take a double dose.",
+      RU: "Примите пропущенную дозу, как только вспомните, затем подождите около 4 часов до следующей. Не принимайте двойную дозу.",
+    },
+    caution: {
+      SK: "Dokončite predpísaný cyklus. Pri opuchu tváre, hrdla alebo ťažkostiach s dýchaním vyhľadajte okamžitú pomoc.",
+      EN: "Finish the prescribed course. Seek urgent help for swelling of the face or throat, or difficulty breathing.",
+      RU: "Завершите назначенный курс. При отёке лица или горла либо затруднении дыхания срочно обратитесь за помощью.",
+    },
+    source: "https://www.nhs.uk/medicines/amoxicillin/how-and-when-to-take-amoxicillin/",
+    sourceLabel: "NHS — Amoxicillin",
+  },
+  {
+    id: "atorvastatin",
+    kind: "tablet",
+    name: { SK: "Atorvastatín 20 mg", EN: "Atorvastatin 20 mg", RU: "Аторвастатин 20 мг" },
+    description: { SK: "Liek na zníženie cholesterolu", EN: "Cholesterol-lowering medicine", RU: "Средство для снижения холестерина" },
+    use: {
+      SK: "Atorvastatín znižuje cholesterol a pomáha predchádzať srdcovo-cievnym ochoreniam.",
+      EN: "Atorvastatin lowers cholesterol and helps prevent cardiovascular disease.",
+      RU: "Аторвастатин снижает холестерин и помогает предотвращать сердечно-сосудистые заболевания.",
+    },
+    missed: {
+      SK: "Ak zabudnete dávku, vynechajte ju a ďalšiu užite v obvyklom čase nasledujúci deň. Neužívajte dvojnásobnú dávku.",
+      EN: "If you forget a dose, skip it and take the next dose at the usual time the following day. Do not take a double dose.",
+      RU: "Если пропустили дозу, не принимайте её, а следующую примите в обычное время на следующий день. Не удваивайте дозу.",
+    },
+    caution: {
+      SK: "Nevysvetliteľná svalová bolesť alebo slabosť môže vyžadovať konzultáciu s lekárom.",
+      EN: "Unexplained muscle pain or weakness may require medical advice.",
+      RU: "Необъяснимая мышечная боль или слабость требует консультации врача.",
+    },
+    source: "https://www.nhs.uk/medicines/atorvastatin/how-and-when-to-take-atorvastatin/",
+    sourceLabel: "NHS — Atorvastatin",
+  },
+  {
+    id: "levothyroxine",
+    kind: "tablet",
+    name: { SK: "Levotyroxín 50 μg", EN: "Levothyroxine 50 μg", RU: "Левотироксин 50 мкг" },
+    description: { SK: "Hormón štítnej žľazy", EN: "Thyroid hormone medicine", RU: "Препарат гормона щитовидной железы" },
+    use: {
+      SK: "Levotyroxín nahrádza hormón štítnej žľazy pri zníženej funkcii štítnej žľazy.",
+      EN: "Levothyroxine replaces thyroid hormone in an underactive thyroid.",
+      RU: "Левотироксин восполняет гормон щитовидной железы при гипотиреозе.",
+    },
+    missed: {
+      SK: "Užite dávku, keď si spomeniete, ak už nie je takmer čas na ďalšiu. Neužívajte dve dávky naraz bez pokynu lekára.",
+      EN: "Take it when remembered unless it is nearly time for the next dose. Do not take two doses together unless your doctor says so.",
+      RU: "Примите дозу, когда вспомните, если уже не близко время следующей. Не принимайте две дозы вместе без указания врача.",
+    },
+    caution: {
+      SK: "Užívajte konzistentne nalačno podľa pokynov a oddeľte od niektorých doplnkov, napríklad vápnika a železa.",
+      EN: "Take consistently on an empty stomach as directed and separate it from some supplements such as calcium and iron.",
+      RU: "Принимайте натощак по инструкции и отдельно от некоторых добавок, например кальция и железа.",
+    },
+    source: "https://www.nhs.uk/medicines/levothyroxine/",
+    sourceLabel: "NHS — Levothyroxine",
+  },
+  {
+    id: "metformin",
+    kind: "tablet",
+    name: { SK: "Metformín 500 mg", EN: "Metformin 500 mg", RU: "Метформин 500 мг" },
+    description: { SK: "Liek na cukrovku 2. typu", EN: "Type 2 diabetes medicine", RU: "Препарат при диабете 2 типа" },
+    use: {
+      SK: "Metformín pomáha znižovať hladinu cukru v krvi pri cukrovke 2. typu.",
+      EN: "Metformin helps lower blood sugar in type 2 diabetes.",
+      RU: "Метформин помогает снижать сахар в крови при диабете 2 типа.",
+    },
+    missed: {
+      SK: "Vynechanú dávku preskočte a ďalšiu užite v obvyklom čase. Neužívajte dvojnásobnú dávku.",
+      EN: "Skip the missed dose and take the next one at the usual time. Do not take a double dose.",
+      RU: "Пропустите забытую дозу и примите следующую в обычное время. Не принимайте двойную дозу.",
+    },
+    caution: {
+      SK: "Zvyčajne sa užíva s jedlom. Pri výraznej dehydratácii alebo závažnom ochorení kontaktujte lekára.",
+      EN: "It is usually taken with food. Contact a doctor during significant dehydration or serious illness.",
+      RU: "Обычно принимается с пищей. При сильном обезвоживании или серьёзном заболевании свяжитесь с врачом.",
+    },
+    source: "https://www.nhs.uk/medicines/metformin/how-and-when-to-take-metformin/",
+    sourceLabel: "NHS — Metformin",
+  },
 ];
 
 export const scheduleByDay = [
