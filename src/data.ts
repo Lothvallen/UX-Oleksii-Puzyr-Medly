@@ -4,8 +4,6 @@ import type {
   Medicine,
 } from "./types";
 
-export const A = "/assets";
-
 export const ui = {
  SK: {
     adviceTitle: "Užitočné rady pre vás dnes",
