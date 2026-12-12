@@ -208,7 +208,7 @@ export const ui = {
     liquidUnit: ["1 порция", "2 порции", "3 порции"],
     injectionUnit: ["1 инъекция", "2 инъекции", "3 инъекции"],
   },
-};
+} as const;
 
 export const weekDays: Record<Language, string[]> = {
   // Сюда перенеси существующий объект weekDays без изменений.
