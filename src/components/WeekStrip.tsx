@@ -1,33 +1,34 @@
 import type { DoseStatus, Language } from "../types";
+import { weekDays } from "../data";
 import DotRow from "./DotRow";
 
 type WeekStripProps = {
-  days: string[];
-  selected: number;
-  onSelect: (day: number) => void;
-  statuses: Record<number, DoseStatus[]>;
   dates: Date[];
+  language: Language;
+  onSelect: (day: number) => void;
+  selected: number;
+  statuses: Record<number, DoseStatus[]>;
 };
 
 export default function WeekStrip({
-  days,
-  selected,
-  onSelect,
-  statuses,
   dates,
+  language,
+  onSelect,
+  selected,
+  statuses,
 }: WeekStripProps) {
   return (
     <div className="week-strip">
-      {days.map((day, index) => (
+      {dates.map((date, index) => (
         <button
-          aria-label={`${day} ${dates[index].getDate()}`}
+          aria-label={`${weekDays[language][index]} ${date.getDate()}`}
           className={`day ${selected === index ? "selected" : ""}`}
-          key={day}
+          key={index}
           onClick={() => onSelect(index)}
           type="button"
         >
-          <strong>{day}</strong>
-          <span>{dates[index].getDate()}</span>
+          <strong>{weekDays[language][index]}</strong>
+          <span>{date.getDate()}</span>
           <DotRow statuses={statuses[index] ?? []} />
         </button>
       ))}
